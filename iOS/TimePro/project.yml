@@ -45,6 +45,8 @@ targets:
         INFOPLIST_KEY_CFBundleDisplayName: TimePro
         INFOPLIST_KEY_LSApplicationCategoryType: public.app-category.productivity
         INFOPLIST_KEY_UILaunchScreen_Generation: YES
+        CODE_SIGN_STYLE: Automatic
+        CODE_SIGN_IDENTITY: "$(inherited)"
     info:
       path: TimePro/Info.plist
       properties:
