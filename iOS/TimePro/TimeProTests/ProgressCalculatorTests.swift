@@ -75,6 +75,24 @@ final class ProgressCalculatorTests: XCTestCase {
         XCTAssertEqual(snapshot.dailyPercent, 13.0 / 25.0 * 100, accuracy: 0.000_001)
     }
 
+    func testIslamicCalendarUsesGregorianYearStart() throws {
+        var islamic = Calendar(identifier: .islamicUmmAlQura)
+        islamic.timeZone = try XCTUnwrap(TimeZone(identifier: "Asia/Shanghai"))
+        islamic.locale = Locale(identifier: "en_US_POSIX")
+
+        var gregorian = Calendar(identifier: .gregorian)
+        gregorian.timeZone = islamic.timeZone
+        gregorian.locale = islamic.locale
+        let jan1 = try XCTUnwrap(
+            gregorian.date(from: DateComponents(year: 2027, month: 1, day: 1, hour: 0, minute: 0, second: 0))
+        )
+
+        let snapshot = ProgressCalculator.snapshot(at: jan1, calendar: islamic)
+        XCTAssertEqual(snapshot.yearlyPercent, 0, accuracy: 0.000_001)
+        XCTAssertEqual(snapshot.dailyPercent, 0, accuracy: 0.000_001)
+        XCTAssertEqual(snapshot.yearStart, jan1)
+    }
+
     func testPercentClampsAndBoundaryIsZero() {
         let start = Date(timeIntervalSince1970: 1_000)
         let end = Date(timeIntervalSince1970: 2_000)

@@ -8,7 +8,11 @@ struct ContentView: View {
     var body: some View {
         TimelineView(.periodic(from: .now, by: 1)) { context in
             let snapshot = ProgressCalculator.snapshot(at: context.date, calendar: calendar)
-            ProgressDashboard(snapshot: snapshot, locale: locale, calendar: calendar)
+            ProgressDashboard(
+                snapshot: snapshot,
+                locale: locale,
+                calendar: ProgressCalculator.gregorianCalendar(from: calendar)
+            )
         }
         .background(TimeProTheme.pageBackground(for: colorScheme).ignoresSafeArea())
     }
@@ -49,7 +53,7 @@ private struct ProgressDashboard: View {
                 .padding(.bottom, 20)
                 .frame(maxWidth: 980)
                 .frame(maxWidth: .infinity)
-                .frame(minHeight: proxy.size.height, alignment: .top)
+                .frame(minHeight: proxy.size.height, alignment: .center)
             }
         }
     }

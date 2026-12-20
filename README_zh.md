@@ -31,7 +31,7 @@ iOS 应用名为 **TimePro**。它会显示当前本地日期和时间、带季�
    ```bash
    xcodebuild -project iOS/TimePro/TimePro.xcodeproj -scheme TimePro -destination 'platform=iOS Simulator,name=iPhone 18 Pro' -configuration Debug CODE_SIGNING_ALLOWED=NO build
    ```
-4. 部署目标为 iOS 18.0。模拟器构建可以关闭代码签名。真机安装和提交 App Store 需要你自己的 Apple 开发者账号与签名证书，本仓库不包含这些内容。
+4. 部署目标为 iOS 18.0。Xcode 工程使用 Automatic 签名，不提交 Team ID 或证书。模拟器构建可用 `CODE_SIGNING_ALLOWED=NO` 跳过签名。真机安装和提交 App Store 需要你自己的 Apple 开发者账号，在 Xcode 里选择自己的 Team 即可。
 
 运行单元测试：
 ```bash

@@ -36,7 +36,7 @@ You need Xcode (this project was built with Xcode 27.2) and an iOS Simulator. No
    ```bash
    xcodebuild -project iOS/TimePro/TimePro.xcodeproj -scheme TimePro -destination 'platform=iOS Simulator,name=iPhone 18 Pro' -configuration Debug CODE_SIGNING_ALLOWED=NO build
    ```
-4. Deployment target is iOS 18.0. Simulator builds can skip code signing. Installing on a physical device or submitting to the App Store needs your own Apple developer account and signing certificates, which are not included.
+4. Deployment target is iOS 18.0. The Xcode project uses Automatic signing and does not commit a team ID or certificates. Simulator builds can skip code signing with `CODE_SIGNING_ALLOWED=NO`. Installing on a physical device or submitting to the App Store needs your own Apple developer account; select your team in Xcode.
 
 To run the unit tests:
 ```bash

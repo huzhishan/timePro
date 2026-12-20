@@ -23,14 +23,25 @@ struct ProgressSnapshot: Equatable, Sendable {
 
 /// Calendar-aware progress math.
 ///
-/// Yearly percent is elapsed time from local January 1 00:00 of the current year
-/// to local January 1 00:00 of the next year, including leap years.
-/// Daily percent is elapsed time from local start of today to local start of
-/// tomorrow, so daylight-saving days use 23- or 25-hour lengths.
+/// Yearly percent is elapsed time from local Gregorian January 1 00:00 of the
+/// current year to local Gregorian January 1 00:00 of the next year, including
+/// leap years. The supplied calendar's identifier is ignored so a non-Gregorian
+/// device calendar cannot change the year being measured; its time zone is kept.
+/// Daily percent is elapsed time from local start of the civil day to local
+/// start of the next day, so daylight-saving days use 23- or 25-hour lengths.
 /// Display values are clamped to 0...100. At an exact period boundary the new
 /// period starts at 0 because `Calendar.dateInterval` uses a half-open range.
 enum ProgressCalculator {
+    /// Gregorian calendar that keeps the supplied time zone and locale.
+    static func gregorianCalendar(from calendar: Calendar) -> Calendar {
+        var gregorian = Calendar(identifier: .gregorian)
+        gregorian.timeZone = calendar.timeZone
+        gregorian.locale = calendar.locale
+        return gregorian
+    }
+
     static func snapshot(at date: Date = Date(), calendar: Calendar = .current) -> ProgressSnapshot {
+        let calendar = gregorianCalendar(from: calendar)
         let day = calendar.dateInterval(of: .day, for: date)
             ?? DateInterval(start: date, duration: 24 * 60 * 60)
         let year = calendar.dateInterval(of: .year, for: date)

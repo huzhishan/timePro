@@ -71,8 +71,8 @@ struct TimeProHomeWidgetView: View {
                 .font(.headline)
             medium
             VStack(spacing: 4) {
-                Text(String(format: String(localized: "remaining.today"), RemainingTimeFormat.today(entry.snapshot.remainingToday)))
-                Text(String(format: String(localized: "remaining.year"), RemainingTimeFormat.year(entry.snapshot.remainingYear)))
+                Text(String(format: String(localized: "remaining.today"), RemainingTimeFormat.today(entry.snapshot.remainingToday, calendar: ProgressCalculator.gregorianCalendar(from: .current))))
+                Text(String(format: String(localized: "remaining.year"), RemainingTimeFormat.year(entry.snapshot.remainingYear, calendar: ProgressCalculator.gregorianCalendar(from: .current))))
             }
             .font(.caption)
             .multilineTextAlignment(.center)
