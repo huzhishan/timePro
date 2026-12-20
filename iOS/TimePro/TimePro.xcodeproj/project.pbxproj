@@ -1,0 +1,650 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0AE6E0FB6EA1D4E517425C2C /* TimeProWidgetBundle.swift in Sources */ = {isa = PBXBuildFile; fileRef = D0DCE26B46832459662E2F3B /* TimeProWidgetBundle.swift */; };
+		155FD6AFC7541DD3C5FC0594 /* TimeProTimeline.swift in Sources */ = {isa = PBXBuildFile; fileRef = D5AABCE51308F79CB8E12967 /* TimeProTimeline.swift */; };
+		1BBB2FB9CC0C3751B3D057BC /* TimeProLockWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = 367829C3963DD1E956B07D1C /* TimeProLockWidget.swift */; };
+		3070EA571F52F6AC84B14D32 /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8B3A329B00B979B7111DBB57 /* Theme.swift */; };
+		59C5B3D081AA15FECD973634 /* TimeProHomeWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = 886C8015B1573A6001483412 /* TimeProHomeWidget.swift */; };
+		6EC956485C63643D1C643712 /* TimeProApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 584FFE4063DB73EE9A64DD3B /* TimeProApp.swift */; };
+		8B54B8EC59F6C5DB624EA105 /* Localizable.strings in Resources */ = {isa = PBXBuildFile; fileRef = F64AEA32FC50EE592D846F31 /* Localizable.strings */; };
+		AA2E3D3EAE521FC9592DC69E /* ProgressCalculator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9BD4BEC33F3F61FB4A818915 /* ProgressCalculator.swift */; };
+		ABAFA6BAA0BF829CA6C71C36 /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8B3A329B00B979B7111DBB57 /* Theme.swift */; };
+		AC89FA12EBC46F5ACDA0BCD8 /* TimeProWidget.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 54CC0E531F46675472CE26B2 /* TimeProWidget.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		B0EF7CA3635970B9198F08E9 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 384B53BF1EAFE0C64A5A28A8 /* Assets.xcassets */; };
+		B429C30F9F6659D75724B954 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = CC4A53B5D3920478F8FA33A8 /* Assets.xcassets */; };
+		BC3C50398EEA37B4C6096943 /* ProgressRingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A5821BACA1D19E656DEB4F37 /* ProgressRingView.swift */; };
+		BF6040CD22BD653B9D1C7D53 /* ProgressCalculatorTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = F74FDFEF50B6008AD9FC4747 /* ProgressCalculatorTests.swift */; };
+		C8F1BB09CF546C42ACFF20A4 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3617AA696A893BA257110B6C /* ContentView.swift */; };
+		CA36E5BE83B09BC9A8EB1CEB /* ProgressCalculator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9BD4BEC33F3F61FB4A818915 /* ProgressCalculator.swift */; };
+		CFAC99A8820362492047244F /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8B3A329B00B979B7111DBB57 /* Theme.swift */; };
+		CFFA925D5D6E97FB1DD335D6 /* ProgressCalculator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9BD4BEC33F3F61FB4A818915 /* ProgressCalculator.swift */; };
+		D992A351EED5E6E964877269 /* ProgressRingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A5821BACA1D19E656DEB4F37 /* ProgressRingView.swift */; };
+		D9E2BA381BD07A76366F7378 /* Localizable.strings in Resources */ = {isa = PBXBuildFile; fileRef = 3CF92C0C044F454A06E177F1 /* Localizable.strings */; };
+		F5010B96C09ECE4D4F2DBD96 /* ProgressRingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A5821BACA1D19E656DEB4F37 /* ProgressRingView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		807051E3CBE49EB7D2B7A76A /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 3BAE738661D3BD6AD180B2DD /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 809BB6502543A6D717440313;
+			remoteInfo = TimeProWidget;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		B4F1526B58E2CEC7004DFF96 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				AC89FA12EBC46F5ACDA0BCD8 /* TimeProWidget.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		0D4D769C7A205F825DEF8555 /* TimeProTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = TimeProTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		2C53644C95DB57F94E046A79 /* en */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = en; path = en.lproj/Localizable.strings; sourceTree = "<group>"; };
+		3617AA696A893BA257110B6C /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		367829C3963DD1E956B07D1C /* TimeProLockWidget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TimeProLockWidget.swift; sourceTree = "<group>"; };
+		384B53BF1EAFE0C64A5A28A8 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		4B4304B38C879540E7A7F859 /* zh-Hans */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = "zh-Hans"; path = "zh-Hans.lproj/Localizable.strings"; sourceTree = "<group>"; };
+		54CC0E531F46675472CE26B2 /* TimeProWidget.appex */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = "wrapper.app-extension"; path = TimeProWidget.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		584FFE4063DB73EE9A64DD3B /* TimeProApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TimeProApp.swift; sourceTree = "<group>"; };
+		88624BDC43EE6784844EBBA5 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		886C8015B1573A6001483412 /* TimeProHomeWidget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TimeProHomeWidget.swift; sourceTree = "<group>"; };
+		8B3A329B00B979B7111DBB57 /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
+		9640F4C9994057D4F1A5449B /* TimePro.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = TimePro.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		9BD4BEC33F3F61FB4A818915 /* ProgressCalculator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProgressCalculator.swift; sourceTree = "<group>"; };
+		9F5840807A6A7BDC83EA9E86 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		A204E4691FF4B361F7BF9FCE /* en */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = en; path = en.lproj/Localizable.strings; sourceTree = "<group>"; };
+		A5821BACA1D19E656DEB4F37 /* ProgressRingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProgressRingView.swift; sourceTree = "<group>"; };
+		CC4A53B5D3920478F8FA33A8 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		D0DCE26B46832459662E2F3B /* TimeProWidgetBundle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TimeProWidgetBundle.swift; sourceTree = "<group>"; };
+		D5AABCE51308F79CB8E12967 /* TimeProTimeline.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TimeProTimeline.swift; sourceTree = "<group>"; };
+		F74FDFEF50B6008AD9FC4747 /* ProgressCalculatorTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProgressCalculatorTests.swift; sourceTree = "<group>"; };
+		F8B40AA6EA3527B4545B0949 /* zh-Hans */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = "zh-Hans"; path = "zh-Hans.lproj/Localizable.strings"; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		22EB6F4491A0659E01F0435D /* TimeProWidget */ = {
+			isa = PBXGroup;
+			children = (
+				384B53BF1EAFE0C64A5A28A8 /* Assets.xcassets */,
+				9F5840807A6A7BDC83EA9E86 /* Info.plist */,
+				886C8015B1573A6001483412 /* TimeProHomeWidget.swift */,
+				367829C3963DD1E956B07D1C /* TimeProLockWidget.swift */,
+				D5AABCE51308F79CB8E12967 /* TimeProTimeline.swift */,
+				D0DCE26B46832459662E2F3B /* TimeProWidgetBundle.swift */,
+				3CF92C0C044F454A06E177F1 /* Localizable.strings */,
+			);
+			path = TimeProWidget;
+			sourceTree = "<group>";
+		};
+		437191A6D62AA1B5CCFE40CA /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				9640F4C9994057D4F1A5449B /* TimePro.app */,
+				0D4D769C7A205F825DEF8555 /* TimeProTests.xctest */,
+				54CC0E531F46675472CE26B2 /* TimeProWidget.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		47790D42800E204B4933A0B5 /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				9BD4BEC33F3F61FB4A818915 /* ProgressCalculator.swift */,
+				A5821BACA1D19E656DEB4F37 /* ProgressRingView.swift */,
+				8B3A329B00B979B7111DBB57 /* Theme.swift */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		8C3D238C8C523EE51E97401F = {
+			isa = PBXGroup;
+			children = (
+				47790D42800E204B4933A0B5 /* Shared */,
+				C1C3955577A86F55C9847569 /* TimePro */,
+				C535432BDF19D1BF115FFB28 /* TimeProTests */,
+				22EB6F4491A0659E01F0435D /* TimeProWidget */,
+				437191A6D62AA1B5CCFE40CA /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		C1C3955577A86F55C9847569 /* TimePro */ = {
+			isa = PBXGroup;
+			children = (
+				CC4A53B5D3920478F8FA33A8 /* Assets.xcassets */,
+				3617AA696A893BA257110B6C /* ContentView.swift */,
+				88624BDC43EE6784844EBBA5 /* Info.plist */,
+				584FFE4063DB73EE9A64DD3B /* TimeProApp.swift */,
+				F64AEA32FC50EE592D846F31 /* Localizable.strings */,
+			);
+			path = TimePro;
+			sourceTree = "<group>";
+		};
+		C535432BDF19D1BF115FFB28 /* TimeProTests */ = {
+			isa = PBXGroup;
+			children = (
+				F74FDFEF50B6008AD9FC4747 /* ProgressCalculatorTests.swift */,
+			);
+			path = TimeProTests;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		492C1D5DFD3D866892024FB0 /* TimePro */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C5EBF55A607AC743480E4F54 /* Build configuration list for PBXNativeTarget "TimePro" */;
+			buildPhases = (
+				8BF9F4C13937FCE997516952 /* Sources */,
+				DC4DD706016CDDF58D525D39 /* Resources */,
+				B4F1526B58E2CEC7004DFF96 /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				488E6FC1265F95172F45DF35 /* PBXTargetDependency */,
+			);
+			name = TimePro;
+			packageProductDependencies = (
+			);
+			productName = TimePro;
+			productReference = 9640F4C9994057D4F1A5449B /* TimePro.app */;
+			productType = "com.apple.product-type.application";
+		};
+		809BB6502543A6D717440313 /* TimeProWidget */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 4399D8985B8161F9B998F693 /* Build configuration list for PBXNativeTarget "TimeProWidget" */;
+			buildPhases = (
+				3BDD6AB8587C83E9F2BBE7A3 /* Sources */,
+				085225495C216A166245FFFB /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = TimeProWidget;
+			packageProductDependencies = (
+			);
+			productName = TimeProWidget;
+			productReference = 54CC0E531F46675472CE26B2 /* TimeProWidget.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		A1363535D6E28FCE0D9C2BF2 /* TimeProTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A0C1CB04337C6686C7F510D5 /* Build configuration list for PBXNativeTarget "TimeProTests" */;
+			buildPhases = (
+				0666B167978D5FFC4ED224B8 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = TimeProTests;
+			packageProductDependencies = (
+			);
+			productName = TimeProTests;
+			productReference = 0D4D769C7A205F825DEF8555 /* TimeProTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		3BAE738661D3BD6AD180B2DD /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					492C1D5DFD3D866892024FB0 = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Manual;
+					};
+					809BB6502543A6D717440313 = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Manual;
+					};
+					A1363535D6E28FCE0D9C2BF2 = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Manual;
+					};
+				};
+			};
+			buildConfigurationList = 233E0D3E8953330B6E878168 /* Build configuration list for PBXProject "TimePro" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+				"zh-Hans",
+			);
+			mainGroup = 8C3D238C8C523EE51E97401F;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 437191A6D62AA1B5CCFE40CA /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				492C1D5DFD3D866892024FB0 /* TimePro */,
+				809BB6502543A6D717440313 /* TimeProWidget */,
+				A1363535D6E28FCE0D9C2BF2 /* TimeProTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		085225495C216A166245FFFB /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B0EF7CA3635970B9198F08E9 /* Assets.xcassets in Resources */,
+				D9E2BA381BD07A76366F7378 /* Localizable.strings in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DC4DD706016CDDF58D525D39 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B429C30F9F6659D75724B954 /* Assets.xcassets in Resources */,
+				8B54B8EC59F6C5DB624EA105 /* Localizable.strings in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		0666B167978D5FFC4ED224B8 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AA2E3D3EAE521FC9592DC69E /* ProgressCalculator.swift in Sources */,
+				BF6040CD22BD653B9D1C7D53 /* ProgressCalculatorTests.swift in Sources */,
+				F5010B96C09ECE4D4F2DBD96 /* ProgressRingView.swift in Sources */,
+				CFAC99A8820362492047244F /* Theme.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		3BDD6AB8587C83E9F2BBE7A3 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				CA36E5BE83B09BC9A8EB1CEB /* ProgressCalculator.swift in Sources */,
+				BC3C50398EEA37B4C6096943 /* ProgressRingView.swift in Sources */,
+				3070EA571F52F6AC84B14D32 /* Theme.swift in Sources */,
+				59C5B3D081AA15FECD973634 /* TimeProHomeWidget.swift in Sources */,
+				1BBB2FB9CC0C3751B3D057BC /* TimeProLockWidget.swift in Sources */,
+				155FD6AFC7541DD3C5FC0594 /* TimeProTimeline.swift in Sources */,
+				0AE6E0FB6EA1D4E517425C2C /* TimeProWidgetBundle.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		8BF9F4C13937FCE997516952 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C8F1BB09CF546C42ACFF20A4 /* ContentView.swift in Sources */,
+				CFFA925D5D6E97FB1DD335D6 /* ProgressCalculator.swift in Sources */,
+				D992A351EED5E6E964877269 /* ProgressRingView.swift in Sources */,
+				ABAFA6BAA0BF829CA6C71C36 /* Theme.swift in Sources */,
+				6EC956485C63643D1C643712 /* TimeProApp.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		488E6FC1265F95172F45DF35 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 809BB6502543A6D717440313 /* TimeProWidget */;
+			targetProxy = 807051E3CBE49EB7D2B7A76A /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin PBXVariantGroup section */
+		3CF92C0C044F454A06E177F1 /* Localizable.strings */ = {
+			isa = PBXVariantGroup;
+			children = (
+				A204E4691FF4B361F7BF9FCE /* en */,
+				F8B40AA6EA3527B4545B0949 /* zh-Hans */,
+			);
+			name = Localizable.strings;
+			sourceTree = "<group>";
+		};
+		F64AEA32FC50EE592D846F31 /* Localizable.strings */ = {
+			isa = PBXVariantGroup;
+			children = (
+				2C53644C95DB57F94E046A79 /* en */,
+				4B4304B38C879540E7A7F859 /* zh-Hans */,
+			);
+			name = Localizable.strings;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		0B530183E03A0113BD85C0B9 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = TimePro/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = TimePro;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.productivity";
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.huzhishan.TimePro;
+				PRODUCT_MODULE_NAME = TimePro;
+				PRODUCT_NAME = TimePro;
+				SDKROOT = iphoneos;
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		0B8D68C6DB192DCB2B4B3905 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.huzhishan.TimeProTests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		5553CAD5C19146A0BA1F7189 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = TimeProWidget/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = TimePro;
+				INFOPLIST_KEY_NSExtension_NSExtensionPointIdentifier = "com.apple.widgetkit-extension";
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @executable_path/../../Frameworks";
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.huzhishan.TimePro.Widget;
+				PRODUCT_MODULE_NAME = TimeProWidget;
+				PRODUCT_NAME = TimeProWidget;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		8DA7A8B7E44CA894B9507A0F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.huzhishan.TimeProTests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		951CB4B36C3321D68D7B0D62 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = TimePro/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = TimePro;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.productivity";
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.huzhishan.TimePro;
+				PRODUCT_MODULE_NAME = TimePro;
+				PRODUCT_NAME = TimePro;
+				SDKROOT = iphoneos;
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		9FC510570781590929A492D0 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGNING_ALLOWED = NO;
+				CODE_SIGNING_REQUIRED = NO;
+				CODE_SIGN_IDENTITY = "";
+				CODE_SIGN_STYLE = Manual;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = "";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		EA4086EF75C0D966D2D6801B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGNING_ALLOWED = NO;
+				CODE_SIGNING_REQUIRED = NO;
+				CODE_SIGN_IDENTITY = "";
+				CODE_SIGN_STYLE = Manual;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		EE4869D4DFBDCE433CF4832D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = TimeProWidget/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = TimePro;
+				INFOPLIST_KEY_NSExtension_NSExtensionPointIdentifier = "com.apple.widgetkit-extension";
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @executable_path/../../Frameworks";
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.huzhishan.TimePro.Widget;
+				PRODUCT_MODULE_NAME = TimeProWidget;
+				PRODUCT_NAME = TimeProWidget;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		233E0D3E8953330B6E878168 /* Build configuration list for PBXProject "TimePro" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				EA4086EF75C0D966D2D6801B /* Debug */,
+				9FC510570781590929A492D0 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		4399D8985B8161F9B998F693 /* Build configuration list for PBXNativeTarget "TimeProWidget" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				EE4869D4DFBDCE433CF4832D /* Debug */,
+				5553CAD5C19146A0BA1F7189 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		A0C1CB04337C6686C7F510D5 /* Build configuration list for PBXNativeTarget "TimeProTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				0B8D68C6DB192DCB2B4B3905 /* Debug */,
+				8DA7A8B7E44CA894B9507A0F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		C5EBF55A607AC743480E4F54 /* Build configuration list for PBXNativeTarget "TimePro" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				951CB4B36C3321D68D7B0D62 /* Debug */,
+				0B530183E03A0113BD85C0B9 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 3BAE738661D3BD6AD180B2DD /* Project object */;
+}

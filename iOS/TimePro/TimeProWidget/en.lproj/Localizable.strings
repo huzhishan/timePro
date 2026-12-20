@@ -1,0 +1,12 @@
+"app.subtitle" = "Shows how far this moment is through today, and how far today is through the year. Helpful for time perception.";
+"yearly.title" = "Yearly Progress";
+"daily.title" = "Daily Progress";
+"yearly.short" = "Year";
+"daily.short" = "Day";
+"remaining.today" = "Today remaining: %@";
+"remaining.year" = "Year remaining: %@";
+"a11y.yearly" = "Yearly progress %@";
+"a11y.daily" = "Daily progress %@";
+"widget.displayName" = "TimePro";
+"widget.lock.displayName" = "TimePro Lock Screen";
+"widget.description" = "Yearly and daily time progress, updated through the day.";

@@ -1,0 +1,12 @@
+"app.subtitle" = "显示当下时间占一整天的比例，以及今天占全年的比例，有助于增强时间感知。";
+"yearly.title" = "年度进度";
+"daily.title" = "每日进度";
+"yearly.short" = "年";
+"daily.short" = "日";
+"remaining.today" = "今日剩余：%@";
+"remaining.year" = "今年剩余：%@";
+"a11y.yearly" = "年度进度 %@";
+"a11y.daily" = "每日进度 %@";
+"widget.displayName" = "TimePro";
+"widget.lock.displayName" = "TimePro 锁屏";
+"widget.description" = "显示年度进度与每日进度。";
